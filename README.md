@@ -221,6 +221,11 @@ fuller model is in [Defence Architecture](docs/04-defence-architecture.md).
   executable environments, a policy-violation benchmark (PolicyGym), and trained
   policy guards that lower attack success more than placing the policy in the
   prompt.
+- [WebMCP Explorer](https://github.com/CorsenAI/webmcp-explorer) - Chrome
+  extension and mobile apps that list the WebMCP tools a page exposes to agents,
+  run them behind an approval prompt, and review their declared contracts for
+  prompt-injection indicators, missing hints, and changed contracts. Findings
+  are labelled indicators, not a certification.
 - [Tools catalogue](resources/tools.md) - Defensive tools for red teaming,
   evaluation, observability, inventory, and runtime control.
 
